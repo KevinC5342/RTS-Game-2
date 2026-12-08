@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bcd1f111uprxn"]
 
 [ext_resource type="Script" uid="uid://4dm1c6ynbmq3" path="res://troops.gd" id="1_c8myp"]
+[ext_resource type="Texture2D" uid="uid://ys3p7vkp80ke" path="res://troop1.png" id="2_pl3yp"]
 
 [node name="Troops" type="CharacterBody2D" unique_id=1112761126]
 script = ExtResource("1_c8myp")
@@ -8,3 +9,8 @@ script = ExtResource("1_c8myp")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=308219063]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2043976161]
+
+[node name="Troop1" type="Sprite2D" parent="." unique_id=1073717686]
+position = Vector2(-7.1525574e-07, 0)
+scale = Vector2(0.14620939, 0.14620939)
+texture = ExtResource("2_pl3yp")

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://y57da4kcyc5k"]
+
+[ext_resource type="Texture2D" uid="uid://x2yaqwvxbeir" path="res://monster.png" id="1_eb7n8"]
+[ext_resource type="Script" uid="uid://bwy8qfsvyta75" path="res://monsters.gd" id="1_v164h"]
+
+[node name="monsters" type="CharacterBody2D" unique_id=105088147]
+script = ExtResource("1_v164h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2028636008]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1616038564]
+scale = Vector2(0.12695748, 0.13143182)
+texture = ExtResource("1_eb7n8")
