@@ -3,15 +3,11 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bynm10amrqyhb"
-path="res://.godot/imported/snow.png-8fc270e39b7d8de8c01e5d1a513fe7a7.ctex"
-metadata={
-"vram_texture": false
-}
+valid=false
 
 [deps]
 
 source_file="res://snow.png"
-dest_files=["res://.godot/imported/snow.png-8fc270e39b7d8de8c01e5d1a513fe7a7.ctex"]
 
 [params]
 

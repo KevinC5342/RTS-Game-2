@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c6sx1mfa12d5j"]
+
+[ext_resource type="Script" uid="uid://cum1i734msb5b" path="res://commander.gd" id="1_x6uik"]
+[ext_resource type="Texture2D" uid="uid://cv4qiajjrv4pi" path="res://commander.png" id="2_gds87"]
+
+[node name="Commander" type="CharacterBody2D" unique_id=1059181561]
+script = ExtResource("1_x6uik")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=612526356]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1581203108]
+
+[node name="Commander" type="Sprite2D" parent="." unique_id=1648784798]
+position = Vector2(2.026558e-06, 0)
+scale = Vector2(0.04833334, 0.043333337)
+texture = ExtResource("2_gds87")
