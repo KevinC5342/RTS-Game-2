@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://biffanx70w51r"]
+
+[ext_resource type="Texture2D" uid="uid://bya2n0g5f0xrc" path="res://blacksmith.png" id="1_lhg5x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mi5tt"]
+size = Vector2(76, 20)
+
+[node name="Buildings" type="CharacterBody2D" unique_id=975653380]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1008731393]
+position = Vector2(0, 16)
+shape = SubResource("RectangleShape2D_mi5tt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=562907864]
+scale = Vector2(0.12695748, 0.13143182)
+texture = ExtResource("1_lhg5x")

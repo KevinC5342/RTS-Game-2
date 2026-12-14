@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvsf30wcf4ygm"
-path="res://.godot/imported/commander.png-c76edfd61439156000ad881954a238c3.ctex"
+uid="uid://c6tw0xi4exe6y"
+path="res://.godot/imported/monster2Goblin.png-b5c0d707519370e12c0472936fcd0d8f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://addons/commander.png"
-dest_files=["res://.godot/imported/commander.png-c76edfd61439156000ad881954a238c3.ctex"]
+source_file="res://monster2Goblin.png"
+dest_files=["res://.godot/imported/monster2Goblin.png-b5c0d707519370e12c0472936fcd0d8f.ctex"]
 
 [params]
 
