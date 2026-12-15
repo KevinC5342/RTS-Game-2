@@ -3,11 +3,24 @@
 [ext_resource type="Texture2D" uid="uid://x2yaqwvxbeir" path="res://monster.png" id="1_eb7n8"]
 [ext_resource type="Script" uid="uid://bwy8qfsvyta75" path="res://monsters.gd" id="1_v164h"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6hi7b"]
+size = Vector2(56, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_01vvs"]
+size = Vector2(58, 59)
+
 [node name="monsters" type="CharacterBody2D" unique_id=105088147]
 script = ExtResource("1_v164h")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2028636008]
+[node name="Area2D" type="Area2D" parent="." unique_id=599653248]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2028636008]
+shape = SubResource("RectangleShape2D_6hi7b")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1616038564]
 scale = Vector2(0.12695748, 0.13143182)
 texture = ExtResource("1_eb7n8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1138333786]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_01vvs")
