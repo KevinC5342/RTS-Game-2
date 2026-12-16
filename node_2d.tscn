@@ -1840,7 +1840,7 @@ position = Vector2(479, 285)
 position = Vector2(960, 88)
 
 [node name="Commander" parent="." unique_id=1059181561 instance=ExtResource("8_4d7sh")]
-position = Vector2(167, 559)
+position = Vector2(156, 400)
 
 [node name="Troops" parent="." unique_id=1112761126 instance=ExtResource("9_ir8iy")]
 position = Vector2(657, 331)
