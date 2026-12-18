@@ -1,14 +1,16 @@
 extends CharacterBody2D
 
-@export var speed: float = 250.0
-@export var troop_scene: PackedScene
+
+const speed = 100
+var dir : Vector2
 
 func _physics_process(_delta: float) -> void:
 	var input_dir := Input.get_vector("left", "right", "up", "down")
 	velocity = input_dir * speed
 	move_and_slide()
 
-func spawn_troop() -> void:
-	var new_troop = troop_scene.instantiate()
-	new_troop.global_position = global_position + Vector2(-50, 0)
-	get_parent().add_child(new_troop)
+
+func _unhandled_input(_event: InputEvent):
+	dir.x = Input.get_axis("ui_left", "ui_right")
+	dir.y = Input.get_axis("ui_up", "ui_down")
+	dir = dir.normalized()

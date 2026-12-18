@@ -1,15 +1,30 @@
 [gd_scene format=3 uid="uid://y57da4kcyc5k"]
 
 [ext_resource type="Texture2D" uid="uid://x2yaqwvxbeir" path="res://monster.png" id="1_eb7n8"]
+[ext_resource type="Script" uid="uid://bwy8qfsvyta75" path="res://monsters.gd" id="1_v164h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hqns4"]
-size = Vector2(56, 58)
+size = Vector2(56, 57)
 
 [node name="monsters" type="CharacterBody2D" unique_id=105088147]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2028636008]
-shape = SubResource("RectangleShape2D_hqns4")
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
+wall_min_slide_angle = 0.0
+script = ExtResource("1_v164h")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1616038564]
 scale = Vector2(0.12695748, 0.13143182)
 texture = ExtResource("1_eb7n8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2028636008]
+shape = SubResource("RectangleShape2D_hqns4")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=587492425]
+debug_enabled = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1179795945]
+wait_time = 0.1
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
