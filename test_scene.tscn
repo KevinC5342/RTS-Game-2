@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://chsr5h7uvjbpd"]
+
+[ext_resource type="Script" uid="uid://bofqqfol583nq" path="res://test_scene.gd" id="1_ia1lp"]
+[ext_resource type="Texture2D" uid="uid://ckdhq5fq1spbe" path="res://4050c501-dfd9-4f9f-887f-e46d895b592e-compressed.png" id="2_sasra"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_coq8p"]
+texture = ExtResource("2_sasra")
+35:2/size_in_atlas = Vector2i(27, 33)
+35:2/0 = 0
+3:2/size_in_atlas = Vector2i(29, 30)
+3:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ostyc"]
+sources/1 = SubResource("TileSetAtlasSource_coq8p")
+
+[node name="TestScene" type="Node2D" unique_id=509708762]
+script = ExtResource("1_ia1lp")
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=543201562]
+tile_set = SubResource("TileSet_ostyc")
+
+[node name="Preview" type="TileMapLayer" parent="." unique_id=1192169602]
+tile_set = SubResource("TileSet_ostyc")

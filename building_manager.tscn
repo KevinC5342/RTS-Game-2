@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://sbmdqmkk6fbm"]
+
+[ext_resource type="Script" uid="uid://dsf6v1yu3drfn" path="res://building_manager.gd" id="1_vdbu3"]
+
+[node name="BuildingManager" type="Node2D" unique_id=1907726505]
+script = ExtResource("1_vdbu3")
